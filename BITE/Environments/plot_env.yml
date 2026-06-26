@@ -1,0 +1,15 @@
+name: plot_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - nodejs            # needed for JupyterLab widget extensions
+  - ipywidgets        # interactive widgets support
+  - plotly            # interactive Plotly charts
+  - panel             # dashboarding & apps

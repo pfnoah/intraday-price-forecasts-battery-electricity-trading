@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Large/generated ML artifacts
+Data/
+data/
+Old Files/
+AutogluonModels/
+Wheels/
+*.pkl
+*.csv
+*.npz
+*.mat
+*.zip
+*.whl
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+name: da_schedule_env
+channels:
+  - conda-forge
+  - gurobi
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - pytz
+  - gurobi
+  - scikit-learn
+  - scipy
+  - jupyter
+  - pip:
+      - autogluon
+      - entsoe-py
